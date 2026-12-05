@@ -1,7 +1,7 @@
 use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
-use quantulate_x_qci::{Circuit, Gate, GateOperation, Operation, Parameter};
-use quantulate_x_qcuda::CudaBackend;
-use quantulate_x_qsim::{
+use quosep_qci::{Circuit, Gate, GateOperation, Operation, Parameter};
+use quosep_qcuda::CudaBackend;
+use quosep_qsim::{
     run_statevector, ExecutionBackend, ExecutionMode, ExecutionOutput, ExecutionRequest,
 };
 use std::time::Duration;
