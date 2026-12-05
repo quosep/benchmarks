@@ -1,7 +1,7 @@
-# Quantulate-X Benchmarks
+# Quosep Benchmarks
 
 A dedicated repository for reproducible performance measurements across the
-Quantulate-X toolchain. Benchmark harnesses live here rather than inside the
+Quosep toolchain. Benchmark harnesses live here rather than inside the
 individual implementation repositories.
 
 ## Current targets
@@ -12,7 +12,7 @@ individual implementation repositories.
 - **QCI representation boundary** — direct in-process validation versus rkyv
   archive encoding, validated zero-copy access, decoding, and round-trip costs.
 - **Parallel batch execution** — sequential QSim execution versus the bounded
-  Rayon-backed `quantulate-x-parallel` executor, with fixed circuits and
+  Rayon-backed `quosep-parallel` executor, with fixed circuits and
   configurable job/worker counts.
 
 QCI and QSim dependencies are pinned to immutable Git commits. The Parallel
