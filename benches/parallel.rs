@@ -52,10 +52,7 @@ fn run_sequential(backend: &StabilizerBackend, jobs: &[ExecutionJob<'_>]) -> Vec
 
 fn assert_parallel_matches_sequential(
     expected: &[ExecutionOutput],
-    actual: &[quosep_parallel::JobResult<
-        ExecutionOutput,
-        quosep_qsim::SimulationError,
-    >],
+    actual: &[quosep_parallel::JobResult<ExecutionOutput, quosep_qsim::SimulationError>],
     jobs: &[ExecutionJob<'_>],
 ) {
     assert_eq!(actual.len(), expected.len());
