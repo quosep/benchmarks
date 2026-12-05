@@ -1,7 +1,7 @@
 # Vendored Parallel Snapshot
 
 This directory contains the source snapshot of
-[quantulate-x/parallel](https://github.com/quantulate-x/parallel) at commit
+[quosep/parallel](https://github.com/quosep/parallel) at commit
 `b33cf5039f8cf43fc01bb0b31f89da37302a2dda`.
 
 The upstream repository is private, so GitHub-hosted CI for this repository
