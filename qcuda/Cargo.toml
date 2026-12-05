@@ -6,7 +6,7 @@ publish = false
 
 [dependencies]
 criterion = "0.5"
-quosep-qci = { git = "https://github.com/quosep/qci", rev = "3dd22792a6b0a114eb348682205e2171df7b5734", default-features = false }
+quosep-qci = { git = "https://github.com/quosep/qci", rev = "58230c4e90c189a62f125ded9116c4f4eea54140", default-features = false }
 quosep-qsim = { git = "https://github.com/quosep/qsim", rev = "b62c496c02452ece42db77589fecb08f0cb7e66d" }
 quosep-qcuda = { git = "https://github.com/quosep/qcuda", rev = "eb5bcf5df0f826fcaa838cab7268133d2de675af", features = ["cuda"] }
 
