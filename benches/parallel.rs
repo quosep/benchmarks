@@ -1,7 +1,7 @@
 use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
-use quantulate_x_parallel::{ExecutionJob, JobId, JobOutcome, ParallelExecutor};
-use quantulate_x_qci::{Circuit, Gate, GateOperation, Operation};
-use quantulate_x_qsim::{
+use quosep_parallel::{ExecutionJob, JobId, JobOutcome, ParallelExecutor};
+use quosep_qci::{Circuit, Gate, GateOperation, Operation};
+use quosep_qsim::{
     ExecutionBackend, ExecutionMode, ExecutionOutput, ExecutionRequest, StabilizerBackend,
 };
 
@@ -52,9 +52,9 @@ fn run_sequential(backend: &StabilizerBackend, jobs: &[ExecutionJob<'_>]) -> Vec
 
 fn assert_parallel_matches_sequential(
     expected: &[ExecutionOutput],
-    actual: &[quantulate_x_parallel::JobResult<
+    actual: &[quosep_parallel::JobResult<
         ExecutionOutput,
-        quantulate_x_qsim::SimulationError,
+        quosep_qsim::SimulationError,
     >],
     jobs: &[ExecutionJob<'_>],
 ) {
