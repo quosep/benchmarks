@@ -1,5 +1,5 @@
 use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
-use quantulate_x_qci::{Circuit, Gate, GateOperation, Operation};
+use quosep_qci::{Circuit, Gate, GateOperation, Operation};
 
 fn circuit_with_gates(num_qubits: u32, gate_count: usize) -> Circuit {
     let mut circuit = Circuit::new(num_qubits);
