@@ -4,11 +4,11 @@ This directory contains the source snapshot of
 [quosep/parallel](https://github.com/quosep/parallel) at commit
 `b33cf5039f8cf43fc01bb0b31f89da37302a2dda`.
 
-The upstream repository is private, so GitHub-hosted CI for this repository
-cannot fetch it as a cross-repository Git dependency using the repository's
-default `GITHUB_TOKEN`. Keeping this immutable source snapshot here makes the
-benchmark suite reproducible without changing the upstream repository's
-visibility or requiring an additional secret.
+The upstream repository is public. This immutable source snapshot is retained
+intentionally so benchmark runs use the exact recorded implementation rather
+than following a moving branch or fetching a Git dependency during CI. The
+snapshot is therefore a reproducible benchmark input, not a workaround for
+repository access restrictions.
 
 When updating the benchmarked Parallel implementation:
 
