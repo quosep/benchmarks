@@ -1,6 +1,4 @@
-use criterion::{
-    black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput,
-};
+use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
 use quosep_qci::{Circuit, Control, Gate, GateOperation, Operation, Parameter};
 use quosep_qcuda::{CudaBackend, CudaDeviceInfo};
 use quosep_qsim::{
