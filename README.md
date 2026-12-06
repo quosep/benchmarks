@@ -59,6 +59,14 @@ provide a CUDA device. It checks GPU output against the QSim CPU reference
 before timing, and separates backend initialization from steady-state
 end-to-end execution.
 
+The QCUDA workload matrix varies 8, 12, and 16 qubits; 2 and 8 layers; and
+three circuit shapes: single-qubit rotations, CZ entangling layers, and
+singly controlled X gates with alternating positive and negative controls.
+Criterion reports throughput by gate count. Each CUDA workload is checked
+against the CPU state vector with a maximum amplitude-error tolerance of
+`1e-9` before its timed iterations. The same backend is reused across
+workloads of a given qubit count to exercise its workspace reuse path.
+
 Criterion stores local measurements under `target/criterion/`. Compare runs
 on the same machine, with the same toolchain, power profile, and background
 load. Do not compare absolute timings from different machines as if they were
@@ -79,8 +87,8 @@ directly equivalent.
 | `qsim/shot_result_mode` | 16-qubit GHZ workload; 256 shots | Detailed per-shot results versus aggregated counts |
 | `parallel/batch_execution` | 16- and 64-qubit Clifford circuits; 1, 8, or 32 independent jobs; 1, 2, or 4 workers | Sequential QSim batch execution versus bounded parallel dispatch, scheduling, execution, and ordered result collection |
 | `qcuda/backend_initialization` | CUDA device 0 | CUDA context creation and NVRTC kernel compilation |
-| `qcuda/statevector_end_to_end` | 10, 14, 18, and 20 qubits | Full QCUDA request execution including validation, host/device transfer, gate launches, and result copy |
-| `qcuda/cpu_reference_statevector` | Same circuit family and widths | QSim CPU reference runtime for comparison |
+| `qcuda/statevector_end_to_end` | 8, 12, and 16 qubits; 2 or 8 layers; single-qubit, entangling, and controlled workloads | QCUDA end-to-end execution, workspace reuse, and transfer costs across circuit structures |
+| `qcuda/cpu_reference_statevector` | Same workload matrix as QCUDA | QSim CPU reference runtime for correctness and performance comparison |
 
 These are workload-specific measurements, not universal performance claims.
 The constructor benchmark includes allocation and destruction. The empty-circuit
