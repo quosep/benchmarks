@@ -8,7 +8,7 @@ publish = false
 criterion = "0.5"
 quosep-qci = { git = "https://github.com/quosep/qci", rev = "58230c4e90c189a62f125ded9116c4f4eea54140", default-features = false }
 quosep-qsim = { git = "https://github.com/quosep/qsim", rev = "b62c496c02452ece42db77589fecb08f0cb7e66d" }
-quosep-qcuda = { git = "https://github.com/quosep/qcuda", rev = "8f3b676c42b47a0fd5f810abab5e6a09f6634888", features = ["cuda"] }
+quosep-qcuda = { git = "https://github.com/quosep/qcuda", rev = "52ad2f9c5c099625725afd9fe945c4c15bc4b02d", features = ["cuda"] }
 
 [[bench]]
 name = "qcuda"
