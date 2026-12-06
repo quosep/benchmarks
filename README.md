@@ -15,15 +15,11 @@ individual implementation repositories.
   Rayon-backed `quosep-parallel` executor, with fixed circuits and
   configurable job/worker counts.
 
-QCI and QSim dependencies are pinned to immutable Git commits. The Parallel
-benchmark dependency is a source snapshot at the immutable commit recorded in
-`vendor/parallel/UPSTREAM.md`. The upstream
-[quosep/parallel](https://github.com/quosep/parallel) repository is public;
-the snapshot remains vendored deliberately so benchmark runs use an exact,
-reviewable source revision without depending on the current upstream branch
-state or fetching a Git dependency during CI. Update the snapshot and its
-recorded upstream revision together when changing the implementation being
-benchmarked.
+QCI, QSim, and Parallel dependencies are pinned to immutable Git commits.
+The Parallel benchmark uses the public
+[quosep/parallel](https://github.com/quosep/parallel) repository directly,
+pinned to a specific revision for reproducible measurements. Update the
+revision deliberately when changing the implementation being benchmarked.
 
 ## Run locally
 
