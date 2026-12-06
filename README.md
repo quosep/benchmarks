@@ -57,7 +57,7 @@ cargo bench --manifest-path qcuda/Cargo.toml --bench qcuda
 ```
 
 The GPU-only suite is isolated in `qcuda/Cargo.toml` so the main benchmark
-package does not acquire a mandatory or private QCUDA dependency. It is
+package does not acquire a mandatory QCUDA dependency. It is
 intentionally local-only; the standard GitHub-hosted CI runner does not
 provide a CUDA device. It checks GPU output against the QSim CPU reference
 before timing, and separates backend initialization from steady-state
