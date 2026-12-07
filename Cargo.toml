@@ -1,6 +1,6 @@
 [package]
 name = "quosep-benchmarks"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2021"
 publish = false
 
@@ -8,7 +8,7 @@ publish = false
 criterion = "0.5"
 quosep-qci = { git = "https://github.com/quosep/qci", rev = "e449fa5bc9743557078e98579f15b56059ad557e", features = ["archive"] }
 quosep-qsim = { git = "https://github.com/quosep/qsim", rev = "17474db6a2a86c05ed8bc28805b9360a18b8dfd5" }
-quosep-parallel = { git = "https://github.com/quosep/parallel", rev = "ec2e03d17cc548d20debca678b2440ed5d3eb793" }
+quosep-parallel = { git = "https://github.com/quosep/parallel", rev = "76ec8c8bd9502a01f8dd07509b87e665bcb970e8" }
 
 [[bench]]
 name = "qsim"
