@@ -1,6 +1,6 @@
 [package]
 name = "quosep-qcuda-benchmarks"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 publish = false
 
@@ -8,7 +8,7 @@ publish = false
 criterion = "0.5"
 quosep-qci = { git = "https://github.com/quosep/qci", rev = "e449fa5bc9743557078e98579f15b56059ad557e", default-features = false }
 quosep-qsim = { git = "https://github.com/quosep/qsim", rev = "5c2dceb0642e1dc764f17d3f637951851aa3e09f" }
-quosep-qcuda = { git = "https://github.com/quosep/qcuda", rev = "a6763f211993a0d933dd97c1833f482beef0c7d9", features = ["cuda"] }
+quosep-qcuda = { git = "https://github.com/quosep/qcuda", rev = "3beb71c27cda2577e6921b9da6f999c38037d4bf", features = ["cuda"] }
 num-complex = "0.4"
 
 [[bench]]
