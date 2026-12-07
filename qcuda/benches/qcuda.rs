@@ -49,6 +49,7 @@ fn build_circuit(num_qubits: u32, layers: usize, kind: WorkloadKind) -> Circuit 
                         gate: Gate::Ry,
                         targets: vec![qubit],
                         params: vec![Parameter::angle_radians(angle)],
+                        parameter_values: Vec::new(),
                         controls: Vec::new(),
                         op_id: None,
                     }));
@@ -67,6 +68,7 @@ fn build_circuit(num_qubits: u32, layers: usize, kind: WorkloadKind) -> Circuit 
                         gate: Gate::Rz,
                         targets: vec![qubit],
                         params: vec![Parameter::angle_radians(angle)],
+                        parameter_values: Vec::new(),
                         controls: Vec::new(),
                         op_id: None,
                     }));
