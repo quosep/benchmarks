@@ -8,7 +8,7 @@ publish = false
 criterion = "0.5"
 quosep-qci = { git = "https://github.com/quosep/qci", rev = "31eeebd29d24e749f08ff4d49d131dfb54da0ba7", features = ["archive"] }
 quosep-qsim = { git = "https://github.com/quosep/qsim", rev = "69ad4cb9cf0ae3833f5e65fa56848e4a7f3feb4f" }
-quosep-parallel = { git = "https://github.com/quosep/parallel", rev = "76ec8c8bd9502a01f8dd07509b87e665bcb970e8" }
+quosep-parallel = { git = "https://github.com/quosep/parallel", rev = "7e3657f9963bbf6cec9e2988415cbd9887b0aff4" }
 
 [[bench]]
 name = "qsim"
